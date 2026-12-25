@@ -481,7 +481,7 @@ var EncounterTotals = (function () {
 // The manifest needs a registered widget; this one has nothing to mount. The
 // panel arrives through the builder's draft event, listened for above.
 if (typeof Chronicle !== 'undefined' && Chronicle && Chronicle.register) {
-  Chronicle.register('encounter-totals', {
+  Chronicle.register('dnd2014-encounter-totals', {
     init: function () {},
     destroy: function () {}
   });

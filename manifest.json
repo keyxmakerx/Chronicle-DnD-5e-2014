@@ -1350,7 +1350,7 @@
   },
   "widgets": [
     {
-      "slug": "dnd-hero-sheet",
+      "slug": "dnd2014-hero-sheet",
       "name": "Hero Sheet",
       "description": "The D&D hero sheet, read as one turn: hit points, Armor Class and spell slots, then actions, bonus actions and reactions. It takes the place of a hero page's content, through the manifest's renderers.",
       "icon": "fa-shield-halved",
@@ -1370,7 +1370,7 @@
       ]
     },
     {
-      "slug": "encounter-totals",
+      "slug": "dnd2014-encounter-totals",
       "name": "Encounter Totals",
       "description": "The fight's totals in the encounter builder: heroes and levels, creatures and XP, and a bar against the XP the DM says the party handles. Chronicle loads it itself; there is nothing to place.",
       "icon": "fa-scale-balanced",
@@ -1386,12 +1386,12 @@
   "renderers": [
     {
       "slug": "dnd5e-2014-character",
-      "widget": "dnd-hero-sheet",
+      "widget": "dnd2014-hero-sheet",
       "description": "The hero sheet on the Character pages this package makes."
     },
     {
       "preset_category": "character",
-      "widget": "dnd-hero-sheet",
+      "widget": "dnd2014-hero-sheet",
       "description": "The hero sheet on any other page type whose pages are heroes."
     }
   ],

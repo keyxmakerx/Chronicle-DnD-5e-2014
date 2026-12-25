@@ -871,7 +871,7 @@ var DndHeroSheet = (function () {
   // Layout only. Colours, fonts and shapes are the sheet style's own tokens,
   // so all twelve styles fit it.
   function injectStyles() {
-    if (document.getElementById('dnd-hero-sheet-styles')) return;
+    if (document.getElementById('dnd2014-hero-sheet-styles')) return;
     var css = [
       '.dh-root { --dh-hair:color-mix(in srgb,var(--paper-edge) 60%,transparent); }',
       '.dh-folio { width:var(--sheet-width,920px);max-width:100%;margin-inline:auto; }',
@@ -964,12 +964,12 @@ var DndHeroSheet = (function () {
       '[data-motion="off"] .dh-bar i { transition:none; }'
     ];
     var s = document.createElement('style');
-    s.id = 'dnd-hero-sheet-styles';
+    s.id = 'dnd2014-hero-sheet-styles';
     s.textContent = css.join('\n');
     document.head.appendChild(s);
   }
 
-  if (typeof window !== 'undefined' && window.Chronicle && window.Chronicle.register) window.Chronicle.register('dnd-hero-sheet', widget);
+  if (typeof window !== 'undefined' && window.Chronicle && window.Chronicle.register) window.Chronicle.register('dnd2014-hero-sheet', widget);
 
   return {
     byName: byName, refsFrom: refsFrom, turnOf: turnOf, casting: casting, slotsOf: slotsOf, skillsOf: skillsOf, savesOf: savesOf, featuresOf: featuresOf, featureWhen: featureWhen,

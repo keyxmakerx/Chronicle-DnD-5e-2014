@@ -118,7 +118,7 @@ test('heroes need a whole level from 1 to 20', () => {
 
 test('the manifest registers the panel as host mounted', () => {
   const m = JSON.parse(readFileSync(new URL('../manifest.json', import.meta.url), 'utf8'));
-  const w = (m.widgets || []).find((x) => x.slug === 'encounter-totals');
+  const w = (m.widgets || []).find((x) => x.slug === 'dnd2014-encounter-totals');
   assert.ok(w, 'widget entry');
   assert.equal(w.script_file, 'widgets/encounter-totals.js');
   assert.equal(w.host_mounted, true);
