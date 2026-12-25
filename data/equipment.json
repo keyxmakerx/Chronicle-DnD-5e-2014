@@ -1,0 +1,3845 @@
+[
+  {
+    "id": "padded-armor",
+    "name": "Padded Armor",
+    "summary": "Light Armor: AC 11 + Dex modifier.",
+    "description": "Padded armor consists of quilted layers of cloth and batting.\n\n**Light Armor.** Armor Class 11 + Dex modifier. You have disadvantage on Dexterity (Stealth) checks while wearing it. 1 minute to don or doff.",
+    "properties": {
+      "kind": "Light Armor",
+      "cost": "5 gp",
+      "weight": "8 lb.",
+      "armor_class": "11 + Dex modifier",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "light-armor"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "leather-armor",
+    "name": "Leather Armor",
+    "summary": "Light Armor: AC 11 + Dex modifier.",
+    "description": "The breastplate and shoulder protectors of this armor are made of leather that has been stiffened by being boiled in oil. The rest of the armor is made of softer and more flexible materials.\n\n**Light Armor.** Armor Class 11 + Dex modifier. 1 minute to don or doff.",
+    "properties": {
+      "kind": "Light Armor",
+      "cost": "10 gp",
+      "weight": "10 lb.",
+      "armor_class": "11 + Dex modifier"
+    },
+    "tags": [
+      "armor",
+      "light-armor"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "studded-leather-armor",
+    "name": "Studded Leather Armor",
+    "summary": "Light Armor: AC 12 + Dex modifier.",
+    "description": "Made from tough but flexible leather, studded leather is reinforced with close-set rivets or spikes.\n\n**Light Armor.** Armor Class 12 + Dex modifier. 1 minute to don or doff.",
+    "properties": {
+      "kind": "Light Armor",
+      "cost": "45 gp",
+      "weight": "13 lb.",
+      "armor_class": "12 + Dex modifier"
+    },
+    "tags": [
+      "armor",
+      "light-armor"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "hide-armor",
+    "name": "Hide Armor",
+    "summary": "Medium Armor: AC 12 + Dex modifier (max 2).",
+    "description": "This crude armor consists of thick furs and pelts. It is commonly worn by barbarian tribes, evil humanoids, and other folk who lack access to the tools and materials needed to create better armor.\n\n**Medium Armor.** Armor Class 12 + Dex modifier (max 2). 5 minutes to don and 1 minute to doff.",
+    "properties": {
+      "kind": "Medium Armor",
+      "cost": "10 gp",
+      "weight": "12 lb.",
+      "armor_class": "12 + Dex modifier (max 2)"
+    },
+    "tags": [
+      "armor",
+      "medium-armor"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "chain-shirt",
+    "name": "Chain Shirt",
+    "summary": "Medium Armor: AC 13 + Dex modifier (max 2).",
+    "description": "Made of interlocking metal rings, a chain shirt is worn between layers of clothing or leather. This armor offers modest protection to the wearer’s upper body and allows the sound of the rings rubbing against one another to be muffled by outer layers.\n\n**Medium Armor.** Armor Class 13 + Dex modifier (max 2). 5 minutes to don and 1 minute to doff.",
+    "properties": {
+      "kind": "Medium Armor",
+      "cost": "50 gp",
+      "weight": "20 lb.",
+      "armor_class": "13 + Dex modifier (max 2)"
+    },
+    "tags": [
+      "armor",
+      "medium-armor"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "scale-mail",
+    "name": "Scale Mail",
+    "summary": "Medium Armor: AC 14 + Dex modifier (max 2).",
+    "description": "This armor consists of a coat and leggings (and perhaps a separate skirt) of leather covered with overlapping pieces of metal, much like the scales of a fish. The suit includes gauntlets.\n\n**Medium Armor.** Armor Class 14 + Dex modifier (max 2). You have disadvantage on Dexterity (Stealth) checks while wearing it. 5 minutes to don and 1 minute to doff.",
+    "properties": {
+      "kind": "Medium Armor",
+      "cost": "50 gp",
+      "weight": "45 lb.",
+      "armor_class": "14 + Dex modifier (max 2)",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "medium-armor"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "breastplate",
+    "name": "Breastplate",
+    "summary": "Medium Armor: AC 14 + Dex modifier (max 2).",
+    "description": "This armor consists of a fitted metal chest piece worn with supple leather. Although it leaves the legs and arms relatively unprotected, this armor provides good protection for the wearer’s vital organs while leaving the wearer relatively unencumbered.\n\n**Medium Armor.** Armor Class 14 + Dex modifier (max 2). 5 minutes to don and 1 minute to doff.",
+    "properties": {
+      "kind": "Medium Armor",
+      "cost": "400 gp",
+      "weight": "20 lb.",
+      "armor_class": "14 + Dex modifier (max 2)"
+    },
+    "tags": [
+      "armor",
+      "medium-armor"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "half-plate-armor",
+    "name": "Half Plate Armor",
+    "summary": "Medium Armor: AC 15 + Dex modifier (max 2).",
+    "description": "Half plate consists of shaped metal plates that cover most of the wearer’s body. It does not include leg protection beyond simple greaves that are attached with leather straps.\n\n**Medium Armor.** Armor Class 15 + Dex modifier (max 2). You have disadvantage on Dexterity (Stealth) checks while wearing it. 5 minutes to don and 1 minute to doff.",
+    "properties": {
+      "kind": "Medium Armor",
+      "cost": "750 gp",
+      "weight": "40 lb.",
+      "armor_class": "15 + Dex modifier (max 2)",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "medium-armor"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "ring-mail",
+    "name": "Ring Mail",
+    "summary": "Heavy Armor: AC 14.",
+    "description": "This armor is leather armor with heavy rings sewn into it. The rings help reinforce the armor against blows from swords and axes. Ring mail is inferior to chain mail, and it's usually worn only by those who can’t afford better armor.\n\n**Heavy Armor.** Armor Class 14. You have disadvantage on Dexterity (Stealth) checks while wearing it. 10 minutes to don and 5 minutes to doff.",
+    "properties": {
+      "kind": "Heavy Armor",
+      "cost": "30 gp",
+      "weight": "40 lb.",
+      "armor_class": "14",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "heavy-armor"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "chain-mail",
+    "name": "Chain Mail",
+    "summary": "Heavy Armor: AC 16.",
+    "description": "Made of interlocking metal rings, chain mail includes a layer of quilted fabric worn underneath the mail to prevent chafing and to cushion the impact of blows. The suit includes gauntlets.\n\n**Heavy Armor.** Armor Class 16. Str 13 needed to keep your full speed. You have disadvantage on Dexterity (Stealth) checks while wearing it. 10 minutes to don and 5 minutes to doff.",
+    "properties": {
+      "kind": "Heavy Armor",
+      "cost": "75 gp",
+      "weight": "55 lb.",
+      "armor_class": "16",
+      "strength": "Str 13",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "heavy-armor"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "splint-armor",
+    "name": "Splint Armor",
+    "summary": "Heavy Armor: AC 17.",
+    "description": "This armor is made of narrow vertical strips of metal riveted to a backing of leather that is worn over cloth padding. Flexible chain mail protects the joints.\n\n**Heavy Armor.** Armor Class 17. Str 15 needed to keep your full speed. You have disadvantage on Dexterity (Stealth) checks while wearing it. 10 minutes to don and 5 minutes to doff.",
+    "properties": {
+      "kind": "Heavy Armor",
+      "cost": "200 gp",
+      "weight": "60 lb.",
+      "armor_class": "17",
+      "strength": "Str 15",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "heavy-armor"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "plate-armor",
+    "name": "Plate Armor",
+    "summary": "Heavy Armor: AC 18.",
+    "description": "Plate consists of shaped, interlocking metal plates to cover the entire body. A suit of plate includes gauntlets, heavy leather boots, a visored helmet, and thick layers of padding underneath the armor. Buckles and straps distribute the weight over the body.\n\n**Heavy Armor.** Armor Class 18. Str 15 needed to keep your full speed. You have disadvantage on Dexterity (Stealth) checks while wearing it. 10 minutes to don and 5 minutes to doff.",
+    "properties": {
+      "kind": "Heavy Armor",
+      "cost": "1,500 gp",
+      "weight": "65 lb.",
+      "armor_class": "18",
+      "strength": "Str 15",
+      "stealth": "Disadvantage"
+    },
+    "tags": [
+      "armor",
+      "heavy-armor"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "shield",
+    "name": "Shield",
+    "summary": "Shield: AC +2.",
+    "description": "A shield is made from wood or metal and is carried in one hand. Wielding a shield increases your Armor Class by 2. You can benefit from only one shield at a time.\n\n**Shield.** Armor Class +2. 1 action to don or doff.",
+    "properties": {
+      "kind": "Shield",
+      "cost": "10 gp",
+      "weight": "6 lb.",
+      "armor_class": "+2"
+    },
+    "tags": [
+      "armor",
+      "shield"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "club",
+    "name": "Club",
+    "summary": "Simple Melee Weapon: 1d4 Bludgeoning, Light.",
+    "description": "Simple Melee Weapon. Damage 1d4 Bludgeoning. Properties: Light.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "1 sp",
+      "weight": "2 lb.",
+      "damage": "1d4 Bludgeoning",
+      "weapon_properties": "Light"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "dagger",
+    "name": "Dagger",
+    "summary": "Simple Melee Weapon: 1d4 Piercing, Finesse, Light, Thrown (Range 20/60).",
+    "description": "Simple Melee Weapon. Damage 1d4 Piercing. Properties: Finesse, Light, Thrown (Range 20/60).",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "2 gp",
+      "weight": "1 lb.",
+      "damage": "1d4 Piercing",
+      "weapon_properties": "Finesse, Light, Thrown (Range 20/60)"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "greatclub",
+    "name": "Greatclub",
+    "summary": "Simple Melee Weapon: 1d8 Bludgeoning, Two-handed.",
+    "description": "Simple Melee Weapon. Damage 1d8 Bludgeoning. Properties: Two-handed.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "2 sp",
+      "weight": "10 lb.",
+      "damage": "1d8 Bludgeoning",
+      "weapon_properties": "Two-handed"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "handaxe",
+    "name": "Handaxe",
+    "summary": "Simple Melee Weapon: 1d6 Slashing, Light, Thrown (Range 20/60).",
+    "description": "Simple Melee Weapon. Damage 1d6 Slashing. Properties: Light, Thrown (Range 20/60).",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "5 gp",
+      "weight": "2 lb.",
+      "damage": "1d6 Slashing",
+      "weapon_properties": "Light, Thrown (Range 20/60)"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "javelin",
+    "name": "Javelin",
+    "summary": "Simple Melee Weapon: 1d6 Piercing, Thrown (Range 30/120).",
+    "description": "Simple Melee Weapon. Damage 1d6 Piercing. Properties: Thrown (Range 30/120).",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "5 sp",
+      "weight": "2 lb.",
+      "damage": "1d6 Piercing",
+      "weapon_properties": "Thrown (Range 30/120)"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "light-hammer",
+    "name": "Light Hammer",
+    "summary": "Simple Melee Weapon: 1d4 Bludgeoning, Light, Thrown (Range 20/60).",
+    "description": "Simple Melee Weapon. Damage 1d4 Bludgeoning. Properties: Light, Thrown (Range 20/60).",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "2 gp",
+      "weight": "2 lb.",
+      "damage": "1d4 Bludgeoning",
+      "weapon_properties": "Light, Thrown (Range 20/60)"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "mace",
+    "name": "Mace",
+    "summary": "Simple Melee Weapon: 1d6 Bludgeoning.",
+    "description": "Simple Melee Weapon. Damage 1d6 Bludgeoning. Properties: none.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "5 gp",
+      "weight": "4 lb.",
+      "damage": "1d6 Bludgeoning"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "quarterstaff",
+    "name": "Quarterstaff",
+    "summary": "Simple Melee Weapon: 1d6 Bludgeoning, Versatile (1d8).",
+    "description": "Simple Melee Weapon. Damage 1d6 Bludgeoning. Properties: Versatile (1d8).",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "2 sp",
+      "weight": "4 lb.",
+      "damage": "1d6 Bludgeoning",
+      "weapon_properties": "Versatile (1d8)"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "sickle",
+    "name": "Sickle",
+    "summary": "Simple Melee Weapon: 1d4 Slashing, Light.",
+    "description": "Simple Melee Weapon. Damage 1d4 Slashing. Properties: Light.",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "1 gp",
+      "weight": "2 lb.",
+      "damage": "1d4 Slashing",
+      "weapon_properties": "Light"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "spear",
+    "name": "Spear",
+    "summary": "Simple Melee Weapon: 1d6 Piercing, Thrown (Range 20/60), Versatile (1d8).",
+    "description": "Simple Melee Weapon. Damage 1d6 Piercing. Properties: Thrown (Range 20/60), Versatile (1d8).",
+    "properties": {
+      "kind": "Simple Melee Weapon",
+      "cost": "1 gp",
+      "weight": "3 lb.",
+      "damage": "1d6 Piercing",
+      "weapon_properties": "Thrown (Range 20/60), Versatile (1d8)"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "light-crossbow",
+    "name": "Light Crossbow",
+    "summary": "Simple Ranged Weapon: 1d8 Piercing, Ammunition (Range 80/320), Loading, Two-handed.",
+    "description": "Simple Ranged Weapon. Damage 1d8 Piercing. Properties: Ammunition (Range 80/320), Loading, Two-handed.",
+    "properties": {
+      "kind": "Simple Ranged Weapon",
+      "cost": "25 gp",
+      "weight": "5 lb.",
+      "damage": "1d8 Piercing",
+      "weapon_properties": "Ammunition (Range 80/320), Loading, Two-handed"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "ranged"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "dart",
+    "name": "Dart",
+    "summary": "Simple Ranged Weapon: 1d4 Piercing, Finesse, Thrown (Range 20/60).",
+    "description": "Simple Ranged Weapon. Damage 1d4 Piercing. Properties: Finesse, Thrown (Range 20/60).",
+    "properties": {
+      "kind": "Simple Ranged Weapon",
+      "cost": "5 cp",
+      "weight": "1/4 lb.",
+      "damage": "1d4 Piercing",
+      "weapon_properties": "Finesse, Thrown (Range 20/60)"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "ranged"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "shortbow",
+    "name": "Shortbow",
+    "summary": "Simple Ranged Weapon: 1d6 Piercing, Ammunition (Range 80/320), Two-handed.",
+    "description": "Simple Ranged Weapon. Damage 1d6 Piercing. Properties: Ammunition (Range 80/320), Two-handed.",
+    "properties": {
+      "kind": "Simple Ranged Weapon",
+      "cost": "25 gp",
+      "weight": "2 lb.",
+      "damage": "1d6 Piercing",
+      "weapon_properties": "Ammunition (Range 80/320), Two-handed"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "ranged"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "sling",
+    "name": "Sling",
+    "summary": "Simple Ranged Weapon: 1d4 Bludgeoning, Ammunition (Range 30/120).",
+    "description": "Simple Ranged Weapon. Damage 1d4 Bludgeoning. Properties: Ammunition (Range 30/120).",
+    "properties": {
+      "kind": "Simple Ranged Weapon",
+      "cost": "1 sp",
+      "damage": "1d4 Bludgeoning",
+      "weapon_properties": "Ammunition (Range 30/120)"
+    },
+    "tags": [
+      "weapon",
+      "simple",
+      "ranged"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "battleaxe",
+    "name": "Battleaxe",
+    "summary": "Martial Melee Weapon: 1d8 Slashing, Versatile (1d10).",
+    "description": "Martial Melee Weapon. Damage 1d8 Slashing. Properties: Versatile (1d10).",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "10 gp",
+      "weight": "4 lb.",
+      "damage": "1d8 Slashing",
+      "weapon_properties": "Versatile (1d10)"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "flail",
+    "name": "Flail",
+    "summary": "Martial Melee Weapon: 1d8 Bludgeoning.",
+    "description": "Martial Melee Weapon. Damage 1d8 Bludgeoning. Properties: none.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "10 gp",
+      "weight": "2 lb.",
+      "damage": "1d8 Bludgeoning"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "glaive",
+    "name": "Glaive",
+    "summary": "Martial Melee Weapon: 1d10 Slashing, Heavy, Reach, Two-handed.",
+    "description": "Martial Melee Weapon. Damage 1d10 Slashing. Properties: Heavy, Reach, Two-handed.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "20 gp",
+      "weight": "6 lb.",
+      "damage": "1d10 Slashing",
+      "weapon_properties": "Heavy, Reach, Two-handed"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "greataxe",
+    "name": "Greataxe",
+    "summary": "Martial Melee Weapon: 1d12 Slashing, Heavy, Two-handed.",
+    "description": "Martial Melee Weapon. Damage 1d12 Slashing. Properties: Heavy, Two-handed.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "30 gp",
+      "weight": "7 lb.",
+      "damage": "1d12 Slashing",
+      "weapon_properties": "Heavy, Two-handed"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "greatsword",
+    "name": "Greatsword",
+    "summary": "Martial Melee Weapon: 2d6 Slashing, Heavy, Two-handed.",
+    "description": "Martial Melee Weapon. Damage 2d6 Slashing. Properties: Heavy, Two-handed.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "50 gp",
+      "weight": "6 lb.",
+      "damage": "2d6 Slashing",
+      "weapon_properties": "Heavy, Two-handed"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "halberd",
+    "name": "Halberd",
+    "summary": "Martial Melee Weapon: 1d10 Slashing, Heavy, Reach, Two-handed.",
+    "description": "Martial Melee Weapon. Damage 1d10 Slashing. Properties: Heavy, Reach, Two-handed.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "20 gp",
+      "weight": "6 lb.",
+      "damage": "1d10 Slashing",
+      "weapon_properties": "Heavy, Reach, Two-handed"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "lance",
+    "name": "Lance",
+    "summary": "Martial Melee Weapon: 1d12 Piercing, Reach, Special.",
+    "description": "Martial Melee Weapon. Damage 1d12 Piercing. Properties: Reach, Special.\n\nYou have disadvantage when you use a lance to attack a target within 5 feet of you. Also, a lance requires two hands to wield when you aren’t mounted.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "10 gp",
+      "weight": "6 lb.",
+      "damage": "1d12 Piercing",
+      "weapon_properties": "Reach, Special"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "longsword",
+    "name": "Longsword",
+    "summary": "Martial Melee Weapon: 1d8 Slashing, Versatile (1d10).",
+    "description": "Martial Melee Weapon. Damage 1d8 Slashing. Properties: Versatile (1d10).",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "15 gp",
+      "weight": "3 lb.",
+      "damage": "1d8 Slashing",
+      "weapon_properties": "Versatile (1d10)"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "maul",
+    "name": "Maul",
+    "summary": "Martial Melee Weapon: 2d6 Bludgeoning, Heavy, Two-handed.",
+    "description": "Martial Melee Weapon. Damage 2d6 Bludgeoning. Properties: Heavy, Two-handed.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "10 gp",
+      "weight": "10 lb.",
+      "damage": "2d6 Bludgeoning",
+      "weapon_properties": "Heavy, Two-handed"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "morningstar",
+    "name": "Morningstar",
+    "summary": "Martial Melee Weapon: 1d8 Piercing.",
+    "description": "Martial Melee Weapon. Damage 1d8 Piercing. Properties: none.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "15 gp",
+      "weight": "4 lb.",
+      "damage": "1d8 Piercing"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "pike",
+    "name": "Pike",
+    "summary": "Martial Melee Weapon: 1d10 Piercing, Heavy, Reach, Two-handed.",
+    "description": "Martial Melee Weapon. Damage 1d10 Piercing. Properties: Heavy, Reach, Two-handed.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "5 gp",
+      "weight": "18 lb.",
+      "damage": "1d10 Piercing",
+      "weapon_properties": "Heavy, Reach, Two-handed"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "rapier",
+    "name": "Rapier",
+    "summary": "Martial Melee Weapon: 1d8 Piercing, Finesse.",
+    "description": "Martial Melee Weapon. Damage 1d8 Piercing. Properties: Finesse.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "25 gp",
+      "weight": "2 lb.",
+      "damage": "1d8 Piercing",
+      "weapon_properties": "Finesse"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "scimitar",
+    "name": "Scimitar",
+    "summary": "Martial Melee Weapon: 1d6 Slashing, Finesse, Light.",
+    "description": "Martial Melee Weapon. Damage 1d6 Slashing. Properties: Finesse, Light.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "25 gp",
+      "weight": "3 lb.",
+      "damage": "1d6 Slashing",
+      "weapon_properties": "Finesse, Light"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "shortsword",
+    "name": "Shortsword",
+    "summary": "Martial Melee Weapon: 1d6 Piercing, Finesse, Light.",
+    "description": "Martial Melee Weapon. Damage 1d6 Piercing. Properties: Finesse, Light.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "10 gp",
+      "weight": "2 lb.",
+      "damage": "1d6 Piercing",
+      "weapon_properties": "Finesse, Light"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "trident",
+    "name": "Trident",
+    "summary": "Martial Melee Weapon: 1d6 Piercing, Thrown (Range 20/60), Versatile (1d8).",
+    "description": "Martial Melee Weapon. Damage 1d6 Piercing. Properties: Thrown (Range 20/60), Versatile (1d8).",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "5 gp",
+      "weight": "4 lb.",
+      "damage": "1d6 Piercing",
+      "weapon_properties": "Thrown (Range 20/60), Versatile (1d8)"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "war-pick",
+    "name": "War Pick",
+    "summary": "Martial Melee Weapon: 1d8 Piercing.",
+    "description": "Martial Melee Weapon. Damage 1d8 Piercing. Properties: none.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "5 gp",
+      "weight": "2 lb.",
+      "damage": "1d8 Piercing"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "warhammer",
+    "name": "Warhammer",
+    "summary": "Martial Melee Weapon: 1d8 Bludgeoning, Versatile (1d10).",
+    "description": "Martial Melee Weapon. Damage 1d8 Bludgeoning. Properties: Versatile (1d10).",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "15 gp",
+      "weight": "2 lb.",
+      "damage": "1d8 Bludgeoning",
+      "weapon_properties": "Versatile (1d10)"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "whip",
+    "name": "Whip",
+    "summary": "Martial Melee Weapon: 1d4 Slashing, Finesse, Reach.",
+    "description": "Martial Melee Weapon. Damage 1d4 Slashing. Properties: Finesse, Reach.",
+    "properties": {
+      "kind": "Martial Melee Weapon",
+      "cost": "2 gp",
+      "weight": "3 lb.",
+      "damage": "1d4 Slashing",
+      "weapon_properties": "Finesse, Reach"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "melee"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "blowgun",
+    "name": "Blowgun",
+    "summary": "Martial Ranged Weapon: 1 Piercing, Ammunition (Range 25/100), Loading.",
+    "description": "Martial Ranged Weapon. Damage 1 Piercing. Properties: Ammunition (Range 25/100), Loading.",
+    "properties": {
+      "kind": "Martial Ranged Weapon",
+      "cost": "10 gp",
+      "weight": "1 lb.",
+      "damage": "1 Piercing",
+      "weapon_properties": "Ammunition (Range 25/100), Loading"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "ranged"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "hand-crossbow",
+    "name": "Hand Crossbow",
+    "summary": "Martial Ranged Weapon: 1d6 Piercing, Ammunition (Range 30/120), Light, Loading.",
+    "description": "Martial Ranged Weapon. Damage 1d6 Piercing. Properties: Ammunition (Range 30/120), Light, Loading.",
+    "properties": {
+      "kind": "Martial Ranged Weapon",
+      "cost": "75 gp",
+      "weight": "3 lb.",
+      "damage": "1d6 Piercing",
+      "weapon_properties": "Ammunition (Range 30/120), Light, Loading"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "ranged"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "heavy-crossbow",
+    "name": "Heavy Crossbow",
+    "summary": "Martial Ranged Weapon: 1d10 Piercing, Ammunition (Range 100/400), Heavy, Loading, Two-handed.",
+    "description": "Martial Ranged Weapon. Damage 1d10 Piercing. Properties: Ammunition (Range 100/400), Heavy, Loading, Two-handed.",
+    "properties": {
+      "kind": "Martial Ranged Weapon",
+      "cost": "50 gp",
+      "weight": "18 lb.",
+      "damage": "1d10 Piercing",
+      "weapon_properties": "Ammunition (Range 100/400), Heavy, Loading, Two-handed"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "ranged"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "longbow",
+    "name": "Longbow",
+    "summary": "Martial Ranged Weapon: 1d8 Piercing, Ammunition (Range 150/600), Heavy, Two-handed.",
+    "description": "Martial Ranged Weapon. Damage 1d8 Piercing. Properties: Ammunition (Range 150/600), Heavy, Two-handed.",
+    "properties": {
+      "kind": "Martial Ranged Weapon",
+      "cost": "50 gp",
+      "weight": "2 lb.",
+      "damage": "1d8 Piercing",
+      "weapon_properties": "Ammunition (Range 150/600), Heavy, Two-handed"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "ranged"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "net",
+    "name": "Net",
+    "summary": "Martial Ranged Weapon: Special, Thrown (Range 5/15).",
+    "description": "Martial Ranged Weapon. Properties: Special, Thrown (Range 5/15).\n\nA Large or smaller creature hit by a net is restrained until it is freed. A net has no effect on creatures that are formless, or creatures that are Huge or larger. A creature can use its action to make a DC 10 Strength check, freeing itself or another creature within its reach on a success. Dealing 5 slashing damage to the net (AC 10) also frees the creature without harming it, ending the effect and destroying the net.\n\nWhen you use an action, bonus action, or reaction to attack with a net, you can make only one attack regardless of the number of attacks you can normally make.",
+    "properties": {
+      "kind": "Martial Ranged Weapon",
+      "cost": "1 gp",
+      "weight": "3 lb.",
+      "weapon_properties": "Special, Thrown (Range 5/15)"
+    },
+    "tags": [
+      "weapon",
+      "martial",
+      "ranged"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "abacus",
+    "name": "Abacus",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 2 gp, weight 2 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "acid-vial",
+    "name": "Acid (Vial)",
+    "summary": "As an action, you can splash the contents of this vial onto a creature within 5 feet of you or throw the vial up to 20 feet, shattering it on impact.",
+    "description": "As an action, you can splash the contents of this vial onto a creature within 5 feet of you or throw the vial up to 20 feet, shattering it on impact. In either case, make a ranged attack against a creature or object, treating the acid as an improvised weapon. On a hit, the target takes 2d6 acid damage.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "25 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "alchemists-fire-flask",
+    "name": "Alchemist’s Fire (Flask)",
+    "summary": "This sticky, adhesive fluid ignites when exposed to air.",
+    "description": "This sticky, adhesive fluid ignites when exposed to air. As an action, you can throw this flask up to 20 feet, shattering it on impact. Make a ranged attack against a creature or object, treating the alchemist's fire as an improvised weapon. On a hit, the target takes 1d4 fire damage at the start of each of its turns. A creature can end this damage by using its action to make a DC 10 Dexterity check to extinguish the flames.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "50 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "arrows-20",
+    "name": "Arrows (20)",
+    "summary": "Ammunition.",
+    "description": "Ammunition. Cost 1 gp, weight 1 lb..",
+    "properties": {
+      "kind": "Ammunition",
+      "cost": "1 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear",
+      "ammunition"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "blowgun-needles-50",
+    "name": "Blowgun Needles (50)",
+    "summary": "Ammunition.",
+    "description": "Ammunition. Cost 1 gp, weight 1 lb..",
+    "properties": {
+      "kind": "Ammunition",
+      "cost": "1 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear",
+      "ammunition"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "crossbow-bolts-20",
+    "name": "Crossbow Bolts (20)",
+    "summary": "Ammunition.",
+    "description": "Ammunition. Cost 1 gp, weight 1½ lb..",
+    "properties": {
+      "kind": "Ammunition",
+      "cost": "1 gp",
+      "weight": "1½ lb."
+    },
+    "tags": [
+      "gear",
+      "ammunition"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "sling-bullets-20",
+    "name": "Sling Bullets (20)",
+    "summary": "Ammunition.",
+    "description": "Ammunition. Cost 4 cp, weight 1½ lb..",
+    "properties": {
+      "kind": "Ammunition",
+      "cost": "4 cp",
+      "weight": "1½ lb."
+    },
+    "tags": [
+      "gear",
+      "ammunition"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "antitoxin-vial",
+    "name": "Antitoxin (Vial)",
+    "summary": "A creature that drinks this vial of liquid gains advantage on saving throws against poison for 1 hour.",
+    "description": "A creature that drinks this vial of liquid gains advantage on saving throws against poison for 1 hour. It confers no benefit to undead or constructs.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "50 gp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "crystal",
+    "name": "Crystal",
+    "summary": "An arcane focus is a special item—an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item—designed to channel the power of arcane spells.",
+    "description": "An arcane focus is a special item—an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item—designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.",
+    "properties": {
+      "kind": "Arcane Focus",
+      "cost": "10 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear",
+      "arcane-focus"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "orb",
+    "name": "Orb",
+    "summary": "An arcane focus is a special item—an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item—designed to channel the power of arcane spells.",
+    "description": "An arcane focus is a special item—an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item—designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.",
+    "properties": {
+      "kind": "Arcane Focus",
+      "cost": "20 gp",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "gear",
+      "arcane-focus"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "rod",
+    "name": "Rod",
+    "summary": "An arcane focus is a special item—an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item—designed to channel the power of arcane spells.",
+    "description": "An arcane focus is a special item—an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item—designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.",
+    "properties": {
+      "kind": "Arcane Focus",
+      "cost": "10 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear",
+      "arcane-focus"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "staff",
+    "name": "Staff",
+    "summary": "An arcane focus is a special item—an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item—designed to channel the power of arcane spells.",
+    "description": "An arcane focus is a special item—an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item—designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.",
+    "properties": {
+      "kind": "Arcane Focus",
+      "cost": "5 gp",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear",
+      "arcane-focus"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "wand",
+    "name": "Wand",
+    "summary": "An arcane focus is a special item—an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item—designed to channel the power of arcane spells.",
+    "description": "An arcane focus is a special item—an orb, a crystal, a rod, a specially constructed staff, a wand-like length of wood, or some similar item—designed to channel the power of arcane spells. A sorcerer, warlock, or wizard can use such an item as a spellcasting focus.",
+    "properties": {
+      "kind": "Arcane Focus",
+      "cost": "10 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear",
+      "arcane-focus"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "backpack",
+    "name": "Backpack",
+    "summary": "1 cubic foot/30 pounds of gear",
+    "description": "**Holds.** 1 cubic foot/30 pounds of gear",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "ball-bearings-bag-of-1-000",
+    "name": "Ball Bearings (Bag of 1,000)",
+    "summary": "As an action, you can spill these tiny metal balls from their pouch to cover a level, square area that is 10 feet on a side.",
+    "description": "As an action, you can spill these tiny metal balls from their pouch to cover a level, square area that is 10 feet on a side. A creature moving across the covered area must succeed on a DC 10 Dexterity saving throw or fall prone. A creature moving through the area at half speed doesn’t need to make the save.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "barrel",
+    "name": "Barrel",
+    "summary": "40 gallons liquid, 4 cubic feet solid",
+    "description": "**Holds.** 40 gallons liquid, 4 cubic feet solid",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "70 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "basket",
+    "name": "Basket",
+    "summary": "2 cubic feet/40 pounds of gear",
+    "description": "**Holds.** 2 cubic feet/40 pounds of gear",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "4 sp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "bedroll",
+    "name": "Bedroll",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 1 gp, weight 7 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp",
+      "weight": "7 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "bell",
+    "name": "Bell",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 1 gp.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "blanket",
+    "name": "Blanket",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 5 sp, weight 3 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 sp",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "block-and-tackle",
+    "name": "Block and Tackle",
+    "summary": "A set of pulleys with a cable threaded through them and a hook to attach to objects, a block and tackle allows you to hoist up to four times the weight you can normally lift.",
+    "description": "A set of pulleys with a cable threaded through them and a hook to attach to objects, a block and tackle allows you to hoist up to four times the weight you can normally lift.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "book",
+    "name": "Book",
+    "summary": "A book might contain poetry, historical accounts, information pertaining to a particular field of lore, diagrams and notes on gnomish contraptions, or just about anything else that can be represented…",
+    "description": "A book might contain poetry, historical accounts, information pertaining to a particular field of lore, diagrams and notes on gnomish contraptions, or just about anything else that can be represented using text or pictures. A book of spells is a spellbook (described later in this section).",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "25 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "glass-bottle",
+    "name": "Glass Bottle",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 2 gp, weight 2 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "bucket",
+    "name": "Bucket",
+    "summary": "3 gallons liquid, 1/2 cubic foot solid",
+    "description": "**Holds.** 3 gallons liquid, 1/2 cubic foot solid",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 cp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "caltrops-bag-of-20",
+    "name": "Caltrops (Bag of 20)",
+    "summary": "As an action, you can spread a bag of caltrops to cover a square area that is 5 feet on a side.",
+    "description": "As an action, you can spread a bag of caltrops to cover a square area that is 5 feet on a side. Any creature that enters the area must succeed on a DC 15 Dexterity saving throw or stop moving this turn and take 1 piercing damage. Taking this damage reduces the creature’s walking speed by 10 feet until the creature regains at least 1 hit point. A creature moving through the area at half speed doesn’t need to make the save.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "candle",
+    "name": "Candle",
+    "summary": "For 1 hour, a candle sheds bright light in a 5-foot radius and dim light for an additional 5 feet.",
+    "description": "For 1 hour, a candle sheds bright light in a 5-foot radius and dim light for an additional 5 feet.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 cp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "crossbow-bolt-case",
+    "name": "Crossbow Bolt Case",
+    "summary": "This wooden case can hold up to twenty crossbow bolts.",
+    "description": "This wooden case can hold up to twenty crossbow bolts.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "map-or-scroll-case",
+    "name": "Map or Scroll Case",
+    "summary": "This cylindrical leather case can hold up to ten rolled-up sheets of paper or five rolled-up sheets of parchment.",
+    "description": "This cylindrical leather case can hold up to ten rolled-up sheets of paper or five rolled-up sheets of parchment.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "chain-10-feet",
+    "name": "Chain (10 Feet)",
+    "summary": "A chain has 10 hit points.",
+    "description": "A chain has 10 hit points. It can be burst with a successful DC 20 Strength check.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 gp",
+      "weight": "10 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "chalk-1-piece",
+    "name": "Chalk (1 Piece)",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 1 cp.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 cp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "chest",
+    "name": "Chest",
+    "summary": "12 cubic feet/300 pounds of gear",
+    "description": "**Holds.** 12 cubic feet/300 pounds of gear",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 gp",
+      "weight": "25 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "climbers-kit",
+    "name": "Climber’s Kit",
+    "summary": "A climber’s kit includes special pitons, boot tips, gloves, and a harness.",
+    "description": "A climber’s kit includes special pitons, boot tips, gloves, and a harness. You can use the climber’s kit as an action to anchor yourself; when you do, you can’t fall more than 25 feet from the point where you anchored yourself, and you can’t climb more than 25 feet away from that point without undoing the anchor.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "25 gp",
+      "weight": "12 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "common-clothes",
+    "name": "Common Clothes",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 5 sp, weight 3 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 sp",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "costume-clothes",
+    "name": "Costume Clothes",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 5 gp, weight 4 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 gp",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "fine-clothes",
+    "name": "Fine Clothes",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 15 gp, weight 6 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "15 gp",
+      "weight": "6 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "travelers-clothes",
+    "name": "Traveler’s Clothes",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 2 gp, weight 4 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "component-pouch",
+    "name": "Component Pouch",
+    "summary": "A component pouch is a small, watertight leather belt pouch that has compartments to hold all the material components and other special items you need to cast your spells, except for those components…",
+    "description": "A component pouch is a small, watertight leather belt pouch that has compartments to hold all the material components and other special items you need to cast your spells, except for those components that have a specific cost (as indicated in a spell's description).",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "25 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "crowbar",
+    "name": "Crowbar",
+    "summary": "Using a crowbar grants advantage to Strength checks where the crowbar’s leverage can be applied.",
+    "description": "Using a crowbar grants advantage to Strength checks where the crowbar’s leverage can be applied.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "sprig-of-mistletoe",
+    "name": "Sprig of Mistletoe",
+    "summary": "A druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur…",
+    "description": "A druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur, bones, and teeth from sacred animals. A druid can use such an object as a spellcasting focus.",
+    "properties": {
+      "kind": "Druidic Focus",
+      "cost": "1 gp"
+    },
+    "tags": [
+      "gear",
+      "druidic-focus"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "totem",
+    "name": "Totem",
+    "summary": "A druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur…",
+    "description": "A druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur, bones, and teeth from sacred animals. A druid can use such an object as a spellcasting focus.",
+    "properties": {
+      "kind": "Druidic Focus",
+      "cost": "1 gp"
+    },
+    "tags": [
+      "gear",
+      "druidic-focus"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "wooden-staff",
+    "name": "Wooden Staff",
+    "summary": "A druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur…",
+    "description": "A druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur, bones, and teeth from sacred animals. A druid can use such an object as a spellcasting focus.",
+    "properties": {
+      "kind": "Druidic Focus",
+      "cost": "5 gp",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear",
+      "druidic-focus"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "yew-wand",
+    "name": "Yew Wand",
+    "summary": "A druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur…",
+    "description": "A druidic focus might be a sprig of mistletoe or holly, a wand or scepter made of yew or another special wood, a staff drawn whole out of a living tree, or a totem object incorporating feathers, fur, bones, and teeth from sacred animals. A druid can use such an object as a spellcasting focus.",
+    "properties": {
+      "kind": "Druidic Focus",
+      "cost": "10 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear",
+      "druidic-focus"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "fishing-tackle",
+    "name": "Fishing Tackle",
+    "summary": "This kit includes a wooden rod, silken line, corkwood bobbers, steel hooks, lead sinkers, velvet lures, and narrow netting.",
+    "description": "This kit includes a wooden rod, silken line, corkwood bobbers, steel hooks, lead sinkers, velvet lures, and narrow netting.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "flask-or-tankard",
+    "name": "Flask or Tankard",
+    "summary": "1 pint liquid",
+    "description": "**Holds.** 1 pint liquid",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 cp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "grappling-hook",
+    "name": "Grappling Hook",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 2 gp, weight 4 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "hammer",
+    "name": "Hammer",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 1 gp, weight 3 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "sledge-hammer",
+    "name": "Sledge Hammer",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 2 gp, weight 10 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "10 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "healers-kit",
+    "name": "Healer’s Kit",
+    "summary": "This kit is a leather pouch containing bandages, salves, and splints.",
+    "description": "This kit is a leather pouch containing bandages, salves, and splints. The kit has ten uses. As an action, you can expend one use of the kit to stabilize a creature that has 0 hit points, without needing to make a Wisdom (Medicine) check.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 gp",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "amulet",
+    "name": "Amulet",
+    "summary": "A holy symbol is a representation of a god or pantheon.",
+    "description": "A holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic. Appendix PH-B \"Fantasy-Historical Pantheons\" lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield.",
+    "properties": {
+      "kind": "Holy Symbol",
+      "cost": "5 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear",
+      "holy-symbol"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "emblem",
+    "name": "Emblem",
+    "summary": "A holy symbol is a representation of a god or pantheon.",
+    "description": "A holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic. Appendix PH-B \"Fantasy-Historical Pantheons\" lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield.",
+    "properties": {
+      "kind": "Holy Symbol",
+      "cost": "5 gp"
+    },
+    "tags": [
+      "gear",
+      "holy-symbol"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "reliquary",
+    "name": "Reliquary",
+    "summary": "A holy symbol is a representation of a god or pantheon.",
+    "description": "A holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic. Appendix PH-B \"Fantasy-Historical Pantheons\" lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield.",
+    "properties": {
+      "kind": "Holy Symbol",
+      "cost": "5 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear",
+      "holy-symbol"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "holy-water-flask",
+    "name": "Holy Water (Flask)",
+    "summary": "As an action, you can splash the contents of this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact.",
+    "description": "As an action, you can splash the contents of this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact. In either case, make a ranged attack against a target creature, treating the holy water as an improvised weapon. If the target is a fiend or undead, it takes 2d6 radiant damage.\n\nA cleric or paladin may create holy water by performing a special ritual. The ritual takes 1 hour to perform, uses 25 gp worth of powdered silver, and requires the caster to expend a 1st-level spell slot.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "25 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "hourglass",
+    "name": "Hourglass",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 25 gp, weight 1 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "25 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "hunting-trap",
+    "name": "Hunting Trap",
+    "summary": "When you use your action to set it, this trap forms a saw-toothed steel ring that snaps shut when a creature steps on a pressure plate in the center.",
+    "description": "When you use your action to set it, this trap forms a saw-toothed steel ring that snaps shut when a creature steps on a pressure plate in the center. The trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground. A creature that steps on the plate must succeed on a DC 13 Dexterity saving throw or take 1d4 piercing damage and stop moving. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet long). A creature can use its action to make a DC 13 Strength check, freeing itself or another creature within its reach on a success. Each failed check deals 1 piercing damage to the trapped creature.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 gp",
+      "weight": "25 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "ink-1-ounce-bottle",
+    "name": "Ink (1 Ounce Bottle)",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 10 gp.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "10 gp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "ink-pen",
+    "name": "Ink Pen",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 2 cp.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 cp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "jug-or-pitcher",
+    "name": "Jug or Pitcher",
+    "summary": "1 gallon liquid",
+    "description": "**Holds.** 1 gallon liquid",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 cp",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "ladder-10-foot",
+    "name": "Ladder (10-foot)",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 1 sp, weight 25 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 sp",
+      "weight": "25 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "lamp",
+    "name": "Lamp",
+    "summary": "A lamp casts bright light in a 15-foot radius and dim light for an additional 30 feet.",
+    "description": "A lamp casts bright light in a 15-foot radius and dim light for an additional 30 feet. Once lit, it burns for 6 hours on a flask (1 pint) of oil.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 sp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "bullseye-lantern",
+    "name": "Bullseye Lantern",
+    "summary": "A bullseye lantern casts bright light in a 60-foot cone and dim light for an additional 60 feet.",
+    "description": "A bullseye lantern casts bright light in a 60-foot cone and dim light for an additional 60 feet. Once lit, it burns for 6 hours on a flask (1 pint) of oil.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "10 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "hooded-lantern",
+    "name": "Hooded Lantern",
+    "summary": "A hooded lantern casts bright light in a 30-foot radius and dim light for an additional 30 feet.",
+    "description": "A hooded lantern casts bright light in a 30-foot radius and dim light for an additional 30 feet. Once lit, it burns for 6 hours on a flask (1 pint) of oil. As an action, you can lower the hood, reducing the light to dim light in a 5-foot radius.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "lock",
+    "name": "Lock",
+    "summary": "A key is provided with the lock.",
+    "description": "A key is provided with the lock. Without the key, a creature proficient with thieves’ tools can pick this lock with a successful DC 15 Dexterity check. Your GM may decide that better locks are available for higher prices.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "10 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "magnifying-glass",
+    "name": "Magnifying Glass",
+    "summary": "This lens allows a closer look at small objects.",
+    "description": "This lens allows a closer look at small objects. It is also useful as a substitute for flint and steel when starting fires. Lighting a fire with a magnifying glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite. A magnifying glass grants advantage on any ability check made to appraise or inspect an item that is small or highly detailed.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "100 gp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "manacles",
+    "name": "Manacles",
+    "summary": "These metal restraints can bind a Small or Medium creature.",
+    "description": "These metal restraints can bind a Small or Medium creature. Escaping the manacles requires a successful DC 20 Dexterity check. Breaking them requires a successful DC 20 Strength check. Each set of manacles comes with one key. Without the key, a creature proficient with thieves’ tools can pick the manacles’ lock with a successful DC 15 Dexterity check. Manacles have 15 hit points.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "6 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "mess-kit",
+    "name": "Mess Kit",
+    "summary": "This tin box contains a cup and simple cutlery.",
+    "description": "This tin box contains a cup and simple cutlery. The box clamps together, and one side can be used as a cooking pan and the other as a plate or shallow bowl.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 sp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "steel-mirror",
+    "name": "Steel Mirror",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 5 gp, weight 1/2 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 gp",
+      "weight": "1/2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "oil-flask",
+    "name": "Oil (Flask)",
+    "summary": "Oil usually comes in a clay flask that holds 1 pint.",
+    "description": "Oil usually comes in a clay flask that holds 1 pint. As an action, you can splash the oil in this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact. Make a ranged attack against a target creature or object, treating the oil as an improvised weapon. On a hit, the target is covered in oil. If the target takes any fire damage before the oil dries (after 1 minute), the target takes an additional 5 fire damage from the burning oil. You can also pour a flask of oil on the ground to cover a 5-foot-square area, provided that the surface is level. If lit, the oil burns for 2 rounds and deals 5 fire damage to any creature that enters the area or ends its turn in the area. A creature can take this damage only once per turn.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 sp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "paper-one-sheet",
+    "name": "Paper (One Sheet)",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 2 sp.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 sp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "parchment-one-sheet",
+    "name": "Parchment (One Sheet)",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 1 sp.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 sp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "perfume-vial",
+    "name": "Perfume (Vial)",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 5 gp.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 gp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "miners-pick",
+    "name": "Miner’s Pick",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 2 gp, weight 10 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "10 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "piton",
+    "name": "Piton",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 5 cp, weight 1/4 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 cp",
+      "weight": "1/4 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "basic-poison-vial",
+    "name": "Basic Poison (Vial)",
+    "summary": "You can use the poison in this vial to coat one slashing or piercing weapon or up to three pieces of ammunition.",
+    "description": "You can use the poison in this vial to coat one slashing or piercing weapon or up to three pieces of ammunition. Applying the poison takes an action. A creature hit by the poisoned weapon or ammunition must make a DC 10 Constitution saving throw or take 1d4 poison damage. Once applied, the poison retains potency for 1 minute before drying.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "100 gp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "pole-10-foot",
+    "name": "Pole (10-foot)",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 5 cp, weight 7 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 cp",
+      "weight": "7 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "iron-pot",
+    "name": "Iron Pot",
+    "summary": "1 gallon liquid",
+    "description": "**Holds.** 1 gallon liquid",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "10 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "potion-of-healing",
+    "name": "Potion of Healing",
+    "summary": "A character who drinks the magical red fluid in this vial regains 2d4 + 2 hit points.",
+    "description": "A character who drinks the magical red fluid in this vial regains 2d4 + 2 hit points. Drinking or administering a potion takes an action.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "50 gp",
+      "weight": "1/2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "pouch",
+    "name": "Pouch",
+    "summary": "A cloth or leather pouch can hold up to 20 sling bullets or 50 blowgun needles, among other things.",
+    "description": "A cloth or leather pouch can hold up to 20 sling bullets or 50 blowgun needles, among other things. A compartmentalized pouch for holding spell components is called a component pouch (described earlier in this section).\n\n**Holds.** 1/5 cubic foot/6 pounds of gear",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 sp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "quiver",
+    "name": "Quiver",
+    "summary": "A quiver can hold up to 20 arrows.",
+    "description": "A quiver can hold up to 20 arrows.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "portable-ram",
+    "name": "Portable Ram",
+    "summary": "You can use a portable ram to break down doors.",
+    "description": "You can use a portable ram to break down doors. When doing so, you gain a +4 bonus on the Strength check. One other character can help you use the ram, giving you advantage on this check.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "4 gp",
+      "weight": "35 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "rations-1-day",
+    "name": "Rations (1 Day)",
+    "summary": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+    "description": "Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 sp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "robes",
+    "name": "Robes",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 1 gp, weight 4 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp",
+      "weight": "4 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "hempen-rope-50-feet",
+    "name": "Hempen Rope (50 Feet)",
+    "summary": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+    "description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp",
+      "weight": "10 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "silk-rope-50-feet",
+    "name": "Silk Rope (50 Feet)",
+    "summary": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+    "description": "Rope, whether made of hemp or silk, has 2 hit points and can be burst with a DC 17 Strength check.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "10 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "sack",
+    "name": "Sack",
+    "summary": "1 cubic foot/30 pounds of gear",
+    "description": "**Holds.** 1 cubic foot/30 pounds of gear",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 cp",
+      "weight": "1/2 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "merchants-scale",
+    "name": "Merchant’s Scale",
+    "summary": "A scale includes a small balance, pans, and a suitable assortment of weights up to 2 pounds.",
+    "description": "A scale includes a small balance, pans, and a suitable assortment of weights up to 2 pounds. With it, you can measure the exact weight of small objects, such as raw precious metals or trade goods, to help determine their worth.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 gp",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "sealing-wax",
+    "name": "Sealing Wax",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 5 sp.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 sp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "shovel",
+    "name": "Shovel",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 2 gp, weight 5 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "signal-whistle",
+    "name": "Signal Whistle",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 5 cp.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 cp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "signet-ring",
+    "name": "Signet Ring",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 5 gp.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 gp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "soap",
+    "name": "Soap",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 2 cp.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 cp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "spellbook",
+    "name": "Spellbook",
+    "summary": "Essential for wizards, a spellbook is a leather-bound tome with 100 blank vellum pages suitable for recording spells.",
+    "description": "Essential for wizards, a spellbook is a leather-bound tome with 100 blank vellum pages suitable for recording spells.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "50 gp",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "iron-spikes-10",
+    "name": "Iron Spikes (10)",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 1 gp, weight 5 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "spyglass",
+    "name": "Spyglass",
+    "summary": "Objects viewed through a spyglass are magnified to twice their size.",
+    "description": "Objects viewed through a spyglass are magnified to twice their size.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1,000 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "two-person-tent",
+    "name": "Two-person Tent",
+    "summary": "A simple and portable canvas shelter, a tent sleeps two.",
+    "description": "A simple and portable canvas shelter, a tent sleeps two.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 gp",
+      "weight": "20 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "tinderbox",
+    "name": "Tinderbox",
+    "summary": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire.",
+    "description": "This small container holds flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a torch—or anything else with abundant, exposed fuel—takes an action. Lighting any other fire takes 1 minute.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "5 sp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "torch",
+    "name": "Torch",
+    "summary": "A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet.",
+    "description": "A torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 cp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "vial",
+    "name": "Vial",
+    "summary": "4 ounces liquid",
+    "description": "**Holds.** 4 ounces liquid",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 gp"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "waterskin",
+    "name": "Waterskin",
+    "summary": "4 pints liquid",
+    "description": "**Holds.** 4 pints liquid",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "2 sp",
+      "weight": "5 lb. (full)"
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "whetstone",
+    "name": "Whetstone",
+    "summary": "Adventuring Gear.",
+    "description": "Adventuring Gear. Cost 1 cp, weight 1 lb..",
+    "properties": {
+      "kind": "Adventuring Gear",
+      "cost": "1 cp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "gear"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "alchemists-supplies",
+    "name": "Alchemist’s Supplies",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "50 gp",
+      "weight": "8 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "brewers-supplies",
+    "name": "Brewer’s Supplies",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "20 gp",
+      "weight": "9 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "calligraphers-supplies",
+    "name": "Calligrapher’s Supplies",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "10 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "carpenters-tools",
+    "name": "Carpenter’s Tools",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "8 gp",
+      "weight": "6 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "cartographers-tools",
+    "name": "Cartographer’s Tools",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "15 gp",
+      "weight": "6 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "cobblers-tools",
+    "name": "Cobbler’s Tools",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "5 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "cooks-utensils",
+    "name": "Cook’s Utensils",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "1 gp",
+      "weight": "8 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "glassblowers-tools",
+    "name": "Glassblower’s Tools",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "30 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "jewelers-tools",
+    "name": "Jeweler’s Tools",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "25 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "leatherworkers-tools",
+    "name": "Leatherworker’s Tools",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "5 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "masons-tools",
+    "name": "Mason’s Tools",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "10 gp",
+      "weight": "8 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "painters-supplies",
+    "name": "Painter’s Supplies",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "10 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "potters-tools",
+    "name": "Potter’s Tools",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "10 gp",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "smiths-tools",
+    "name": "Smith’s Tools",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "20 gp",
+      "weight": "8 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "tinkers-tools",
+    "name": "Tinker’s Tools",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "50 gp",
+      "weight": "10 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "weavers-tools",
+    "name": "Weaver’s Tools",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "1 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "woodcarvers-tools",
+    "name": "Woodcarver’s Tools",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "1 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "disguise-kit",
+    "name": "Disguise Kit",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "25 gp",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "forgery-kit",
+    "name": "Forgery Kit",
+    "summary": "These special tools include the items needed to pursue a craft or trade.",
+    "description": "These special tools include the items needed to pursue a craft or trade. The table shows examples of the most common types of tools, each providing items related to a single craft. Proficiency with a set of artisan’s tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan’s tools requires a separate proficiency.",
+    "properties": {
+      "kind": "Artisan’s Tools",
+      "cost": "15 gp",
+      "weight": "5 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "dice-set",
+    "name": "Dice Set",
+    "summary": "This item encompasses a wide range of game pieces, including dice and decks of cards (for games such as Three-Dragon Ante).",
+    "description": "This item encompasses a wide range of game pieces, including dice and decks of cards (for games such as Three-Dragon Ante). A few common examples appear on the Tools table, but other kinds of gaming sets exist. If you are proficient with a gaming set, you can add your proficiency bonus to ability checks you make to play a game with that set. Each type of gaming set requires a separate proficiency.",
+    "properties": {
+      "kind": "Gaming Set",
+      "cost": "1 sp"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "playing-card-set",
+    "name": "Playing Card Set",
+    "summary": "This item encompasses a wide range of game pieces, including dice and decks of cards (for games such as Three-Dragon Ante).",
+    "description": "This item encompasses a wide range of game pieces, including dice and decks of cards (for games such as Three-Dragon Ante). A few common examples appear on the Tools table, but other kinds of gaming sets exist. If you are proficient with a gaming set, you can add your proficiency bonus to ability checks you make to play a game with that set. Each type of gaming set requires a separate proficiency.",
+    "properties": {
+      "kind": "Gaming Set",
+      "cost": "5 sp"
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "herbalism-kit",
+    "name": "Herbalism Kit",
+    "summary": "This kit contains a variety of instruments such as clippers, mortar and pestle, and pouches and vials used by herbalists to create remedies and potions.",
+    "description": "This kit contains a variety of instruments such as clippers, mortar and pestle, and pouches and vials used by herbalists to create remedies and potions. Proficiency with this kit lets you add your proficiency bonus to any ability checks you make to identify or apply herbs. Also, proficiency with this kit is required to create antitoxin and potions of healing.",
+    "properties": {
+      "kind": "Tool",
+      "cost": "5 gp",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "bagpipes",
+    "name": "Bagpipes",
+    "summary": "Several of the most common types of musical instruments are shown on the table as examples.",
+    "description": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "properties": {
+      "kind": "Musical Instrument",
+      "cost": "30 gp",
+      "weight": "6 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "drum",
+    "name": "Drum",
+    "summary": "Several of the most common types of musical instruments are shown on the table as examples.",
+    "description": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "properties": {
+      "kind": "Musical Instrument",
+      "cost": "6 gp",
+      "weight": "3 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "dulcimer",
+    "name": "Dulcimer",
+    "summary": "Several of the most common types of musical instruments are shown on the table as examples.",
+    "description": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "properties": {
+      "kind": "Musical Instrument",
+      "cost": "25 gp",
+      "weight": "10 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "flute",
+    "name": "Flute",
+    "summary": "Several of the most common types of musical instruments are shown on the table as examples.",
+    "description": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "properties": {
+      "kind": "Musical Instrument",
+      "cost": "2 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "lute",
+    "name": "Lute",
+    "summary": "Several of the most common types of musical instruments are shown on the table as examples.",
+    "description": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "properties": {
+      "kind": "Musical Instrument",
+      "cost": "35 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "lyre",
+    "name": "Lyre",
+    "summary": "Several of the most common types of musical instruments are shown on the table as examples.",
+    "description": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "properties": {
+      "kind": "Musical Instrument",
+      "cost": "30 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "horn",
+    "name": "Horn",
+    "summary": "Several of the most common types of musical instruments are shown on the table as examples.",
+    "description": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "properties": {
+      "kind": "Musical Instrument",
+      "cost": "3 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "pan-flute",
+    "name": "Pan Flute",
+    "summary": "Several of the most common types of musical instruments are shown on the table as examples.",
+    "description": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "properties": {
+      "kind": "Musical Instrument",
+      "cost": "12 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "shawm",
+    "name": "Shawm",
+    "summary": "Several of the most common types of musical instruments are shown on the table as examples.",
+    "description": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "properties": {
+      "kind": "Musical Instrument",
+      "cost": "2 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "viol",
+    "name": "Viol",
+    "summary": "Several of the most common types of musical instruments are shown on the table as examples.",
+    "description": "Several of the most common types of musical instruments are shown on the table as examples. If you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.",
+    "properties": {
+      "kind": "Musical Instrument",
+      "cost": "30 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "navigators-tools",
+    "name": "Navigator’s Tools",
+    "summary": "This set of instruments is used for navigation at sea.",
+    "description": "This set of instruments is used for navigation at sea. Proficiency with navigator's tools lets you chart a ship's course and follow navigation charts. In addition, these tools allow you to add your proficiency bonus to any ability check you make to avoid getting lost at sea.",
+    "properties": {
+      "kind": "Tool",
+      "cost": "25 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "poisoners-kit",
+    "name": "Poisoner’s Kit",
+    "summary": "A poisoner’s kit includes the vials, chemicals, and other equipment necessary for the creation of poisons.",
+    "description": "A poisoner’s kit includes the vials, chemicals, and other equipment necessary for the creation of poisons. Proficiency with this kit lets you add your proficiency bonus to any ability checks you make to craft or use poisons.",
+    "properties": {
+      "kind": "Tool",
+      "cost": "50 gp",
+      "weight": "2 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "thieves-tools",
+    "name": "Thieves’ Tools",
+    "summary": "This set of tools includes a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers.",
+    "description": "This set of tools includes a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers. Proficiency with these tools lets you add your proficiency bonus to any ability checks you make to disarm traps or open locks.",
+    "properties": {
+      "kind": "Tool",
+      "cost": "25 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "tool"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "camel",
+    "name": "Camel",
+    "summary": "A mount or beast of burden.",
+    "description": "A mount or beast of burden. Speed 50 ft. It can carry 480 lb.",
+    "properties": {
+      "kind": "Mount",
+      "cost": "50 gp",
+      "speed": "50 ft.",
+      "carrying_capacity": "480 lb."
+    },
+    "tags": [
+      "mount"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "donkey-or-mule",
+    "name": "Donkey or Mule",
+    "summary": "A mount or beast of burden.",
+    "description": "A mount or beast of burden. Speed 40 ft. It can carry 420 lb.",
+    "properties": {
+      "kind": "Mount",
+      "cost": "8 gp",
+      "speed": "40 ft.",
+      "carrying_capacity": "420 lb."
+    },
+    "tags": [
+      "mount"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "elephant",
+    "name": "Elephant",
+    "summary": "A mount or beast of burden.",
+    "description": "A mount or beast of burden. Speed 40 ft. It can carry 1,320 lb.",
+    "properties": {
+      "kind": "Mount",
+      "cost": "200 gp",
+      "speed": "40 ft.",
+      "carrying_capacity": "1,320 lb."
+    },
+    "tags": [
+      "mount"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "draft-horse",
+    "name": "Draft Horse",
+    "summary": "A mount or beast of burden.",
+    "description": "A mount or beast of burden. Speed 40 ft. It can carry 540 lb.",
+    "properties": {
+      "kind": "Mount",
+      "cost": "50 gp",
+      "speed": "40 ft.",
+      "carrying_capacity": "540 lb."
+    },
+    "tags": [
+      "mount"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "riding-horse",
+    "name": "Riding Horse",
+    "summary": "A mount or beast of burden.",
+    "description": "A mount or beast of burden. Speed 60 ft. It can carry 480 lb.",
+    "properties": {
+      "kind": "Mount",
+      "cost": "75 gp",
+      "speed": "60 ft.",
+      "carrying_capacity": "480 lb."
+    },
+    "tags": [
+      "mount"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "mastiff",
+    "name": "Mastiff",
+    "summary": "A mount or beast of burden.",
+    "description": "A mount or beast of burden. Speed 40 ft. It can carry 195 lb.",
+    "properties": {
+      "kind": "Mount",
+      "cost": "25 gp",
+      "speed": "40 ft.",
+      "carrying_capacity": "195 lb."
+    },
+    "tags": [
+      "mount"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "pony",
+    "name": "Pony",
+    "summary": "A mount or beast of burden.",
+    "description": "A mount or beast of burden. Speed 40 ft. It can carry 225 lb.",
+    "properties": {
+      "kind": "Mount",
+      "cost": "30 gp",
+      "speed": "40 ft.",
+      "carrying_capacity": "225 lb."
+    },
+    "tags": [
+      "mount"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "warhorse",
+    "name": "Warhorse",
+    "summary": "A mount or beast of burden.",
+    "description": "A mount or beast of burden. Speed 60 ft. It can carry 540 lb.",
+    "properties": {
+      "kind": "Mount",
+      "cost": "400 gp",
+      "speed": "60 ft.",
+      "carrying_capacity": "540 lb."
+    },
+    "tags": [
+      "mount"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "barding",
+    "name": "Barding",
+    "summary": "Barding is armor designed to protect an animal’s head, neck, chest, and body.",
+    "description": "Barding is armor designed to protect an animal’s head, neck, chest, and body. Any type of armor shown on the Armor table can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+    "properties": {
+      "kind": "Tack and Harness",
+      "cost": "Four times the armor made for Humanoids",
+      "weight": "Twice the armor made for Humanoids"
+    },
+    "tags": [
+      "tack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "bit-and-bridle",
+    "name": "Bit and Bridle",
+    "summary": "Tack and harness.",
+    "description": "Tack and harness. Cost 2 gp, weight 1 lb.",
+    "properties": {
+      "kind": "Tack and Harness",
+      "cost": "2 gp",
+      "weight": "1 lb."
+    },
+    "tags": [
+      "tack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "carriage",
+    "name": "Carriage",
+    "summary": "A drawn vehicle.",
+    "description": "A drawn vehicle. Cost 100 gp, weight 600 lb.",
+    "properties": {
+      "kind": "Drawn Vehicle",
+      "cost": "100 gp",
+      "weight": "600 lb."
+    },
+    "tags": [
+      "vehicle"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "cart",
+    "name": "Cart",
+    "summary": "A drawn vehicle.",
+    "description": "A drawn vehicle. Cost 15 gp, weight 200 lb.",
+    "properties": {
+      "kind": "Drawn Vehicle",
+      "cost": "15 gp",
+      "weight": "200 lb."
+    },
+    "tags": [
+      "vehicle"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "chariot",
+    "name": "Chariot",
+    "summary": "A drawn vehicle.",
+    "description": "A drawn vehicle. Cost 250 gp, weight 100 lb.",
+    "properties": {
+      "kind": "Drawn Vehicle",
+      "cost": "250 gp",
+      "weight": "100 lb."
+    },
+    "tags": [
+      "vehicle"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "feed-per-day",
+    "name": "Feed (Per Day)",
+    "summary": "Tack and harness.",
+    "description": "Tack and harness. Cost 5 cp, weight 10 lb.",
+    "properties": {
+      "kind": "Tack and Harness",
+      "cost": "5 cp",
+      "weight": "10 lb."
+    },
+    "tags": [
+      "tack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "exotic-saddle",
+    "name": "Exotic Saddle",
+    "summary": "A military saddle braces the rider, helping you keep your seat on an active mount in battle.",
+    "description": "A military saddle braces the rider, helping you keep your seat on an active mount in battle. It gives you advantage on any check you make to remain mounted. An exotic saddle is required for riding any aquatic or flying mount.",
+    "properties": {
+      "kind": "Tack and Harness",
+      "cost": "60 gp",
+      "weight": "40 lb."
+    },
+    "tags": [
+      "tack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "military-saddle",
+    "name": "Military Saddle",
+    "summary": "A military saddle braces the rider, helping you keep your seat on an active mount in battle.",
+    "description": "A military saddle braces the rider, helping you keep your seat on an active mount in battle. It gives you advantage on any check you make to remain mounted. An exotic saddle is required for riding any aquatic or flying mount.",
+    "properties": {
+      "kind": "Tack and Harness",
+      "cost": "20 gp",
+      "weight": "30 lb."
+    },
+    "tags": [
+      "tack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "pack-saddle",
+    "name": "Pack Saddle",
+    "summary": "A military saddle braces the rider, helping you keep your seat on an active mount in battle.",
+    "description": "A military saddle braces the rider, helping you keep your seat on an active mount in battle. It gives you advantage on any check you make to remain mounted. An exotic saddle is required for riding any aquatic or flying mount.",
+    "properties": {
+      "kind": "Tack and Harness",
+      "cost": "5 gp",
+      "weight": "15 lb."
+    },
+    "tags": [
+      "tack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "riding-saddle",
+    "name": "Riding Saddle",
+    "summary": "A military saddle braces the rider, helping you keep your seat on an active mount in battle.",
+    "description": "A military saddle braces the rider, helping you keep your seat on an active mount in battle. It gives you advantage on any check you make to remain mounted. An exotic saddle is required for riding any aquatic or flying mount.",
+    "properties": {
+      "kind": "Tack and Harness",
+      "cost": "10 gp",
+      "weight": "25 lb."
+    },
+    "tags": [
+      "tack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "saddlebags",
+    "name": "Saddlebags",
+    "summary": "Tack and harness.",
+    "description": "Tack and harness. Cost 4 gp, weight 8 lb.",
+    "properties": {
+      "kind": "Tack and Harness",
+      "cost": "4 gp",
+      "weight": "8 lb."
+    },
+    "tags": [
+      "tack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "sled",
+    "name": "Sled",
+    "summary": "A drawn vehicle.",
+    "description": "A drawn vehicle. Cost 20 gp, weight 300 lb.",
+    "properties": {
+      "kind": "Drawn Vehicle",
+      "cost": "20 gp",
+      "weight": "300 lb."
+    },
+    "tags": [
+      "vehicle"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "stabling-per-day",
+    "name": "Stabling (Per Day)",
+    "summary": "Tack and harness.",
+    "description": "Tack and harness. Cost 5 sp.",
+    "properties": {
+      "kind": "Tack and Harness",
+      "cost": "5 sp"
+    },
+    "tags": [
+      "tack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "wagon",
+    "name": "Wagon",
+    "summary": "A drawn vehicle.",
+    "description": "A drawn vehicle. Cost 35 gp, weight 400 lb.",
+    "properties": {
+      "kind": "Drawn Vehicle",
+      "cost": "35 gp",
+      "weight": "400 lb."
+    },
+    "tags": [
+      "vehicle"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "galley",
+    "name": "Galley",
+    "summary": "A ship.",
+    "description": "A ship. Speed 4 mph.",
+    "properties": {
+      "kind": "Waterborne Vehicle",
+      "cost": "30,000 gp",
+      "speed": "4 mph"
+    },
+    "tags": [
+      "vehicle"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "keelboat",
+    "name": "Keelboat",
+    "summary": "Keelboats and rowboats are used on lakes and rivers.",
+    "description": "Keelboats and rowboats are used on lakes and rivers. If going downstream, add the speed of the current (typically 3 miles per hour) to the speed of the vehicle. These vehicles can’t be rowed against any significant current, but they can be pulled upstream by draft animals on the shores. A rowboat weighs 100 pounds, in case adventurers carry it over land.",
+    "properties": {
+      "kind": "Waterborne Vehicle",
+      "cost": "3,000 gp",
+      "speed": "1 mph"
+    },
+    "tags": [
+      "vehicle"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "longship",
+    "name": "Longship",
+    "summary": "A ship.",
+    "description": "A ship. Speed 3 mph.",
+    "properties": {
+      "kind": "Waterborne Vehicle",
+      "cost": "10,000 gp",
+      "speed": "3 mph"
+    },
+    "tags": [
+      "vehicle"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "rowboat",
+    "name": "Rowboat",
+    "summary": "Keelboats and rowboats are used on lakes and rivers.",
+    "description": "Keelboats and rowboats are used on lakes and rivers. If going downstream, add the speed of the current (typically 3 miles per hour) to the speed of the vehicle. These vehicles can’t be rowed against any significant current, but they can be pulled upstream by draft animals on the shores. A rowboat weighs 100 pounds, in case adventurers carry it over land.",
+    "properties": {
+      "kind": "Waterborne Vehicle",
+      "cost": "50 gp",
+      "speed": "1½ mph"
+    },
+    "tags": [
+      "vehicle"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "sailing-ship",
+    "name": "Sailing Ship",
+    "summary": "A ship.",
+    "description": "A ship. Speed 2 mph.",
+    "properties": {
+      "kind": "Waterborne Vehicle",
+      "cost": "10,000 gp",
+      "speed": "2 mph"
+    },
+    "tags": [
+      "vehicle"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "warship",
+    "name": "Warship",
+    "summary": "A ship.",
+    "description": "A ship. Speed 2½ mph.",
+    "properties": {
+      "kind": "Waterborne Vehicle",
+      "cost": "25,000 gp",
+      "speed": "2½ mph"
+    },
+    "tags": [
+      "vehicle"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "burglars-pack",
+    "name": "Burglar’s Pack",
+    "summary": "Includes a backpack, a bag of 1,000 ball bearings, 10 feet of string, a bell, 5 candles, a crowbar, a hammer, 10 pitons, a hooded lantern, 2 flasks of oil, 5 days rations, a tinderbox, and a…",
+    "description": "Includes a backpack, a bag of 1,000 ball bearings, 10 feet of string, a bell, 5 candles, a crowbar, a hammer, 10 pitons, a hooded lantern, 2 flasks of oil, 5 days rations, a tinderbox, and a waterskin. The pack also has 50 feet of hempen rope strapped to the side of it.",
+    "properties": {
+      "kind": "Equipment Pack",
+      "cost": "16 gp"
+    },
+    "tags": [
+      "gear",
+      "pack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "diplomats-pack",
+    "name": "Diplomat’s Pack",
+    "summary": "Includes a chest, 2 cases for maps and scrolls, a set of fine clothes, a bottle of ink, an ink pen, a lamp, 2 flasks of oil, 5 sheets of paper, a vial of perfume, sealing wax, and soap.",
+    "description": "Includes a chest, 2 cases for maps and scrolls, a set of fine clothes, a bottle of ink, an ink pen, a lamp, 2 flasks of oil, 5 sheets of paper, a vial of perfume, sealing wax, and soap.",
+    "properties": {
+      "kind": "Equipment Pack",
+      "cost": "39 gp"
+    },
+    "tags": [
+      "gear",
+      "pack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "dungeoneers-pack",
+    "name": "Dungeoneer’s Pack",
+    "summary": "Includes a backpack, a crowbar, a hammer, 10 pitons, 10 torches, a tinderbox, 10 days of rations, and a waterskin.",
+    "description": "Includes a backpack, a crowbar, a hammer, 10 pitons, 10 torches, a tinderbox, 10 days of rations, and a waterskin. The pack also has 50 feet of hempen rope strapped to the side of it.",
+    "properties": {
+      "kind": "Equipment Pack",
+      "cost": "12 gp"
+    },
+    "tags": [
+      "gear",
+      "pack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "entertainers-pack",
+    "name": "Entertainer’s Pack",
+    "summary": "Includes a backpack, a bedroll, 2 costumes, 5 candles, 5 days of rations, a waterskin, and a disguise kit.",
+    "description": "Includes a backpack, a bedroll, 2 costumes, 5 candles, 5 days of rations, a waterskin, and a disguise kit.",
+    "properties": {
+      "kind": "Equipment Pack",
+      "cost": "40 gp"
+    },
+    "tags": [
+      "gear",
+      "pack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "explorers-pack",
+    "name": "Explorer’s Pack",
+    "summary": "Includes a backpack, a bedroll, a mess kit, a tinderbox, 10 torches, 10 days of rations, and a waterskin.",
+    "description": "Includes a backpack, a bedroll, a mess kit, a tinderbox, 10 torches, 10 days of rations, and a waterskin. The pack also has 50 feet of hempen rope strapped to the side of it.",
+    "properties": {
+      "kind": "Equipment Pack",
+      "cost": "10 gp"
+    },
+    "tags": [
+      "gear",
+      "pack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "priests-pack",
+    "name": "Priest’s Pack",
+    "summary": "Includes a backpack, a blanket, 10 candles, a tinderbox, an alms box, 2 blocks of incense, a censer, vestments, 2 days of rations, and a waterskin.",
+    "description": "Includes a backpack, a blanket, 10 candles, a tinderbox, an alms box, 2 blocks of incense, a censer, vestments, 2 days of rations, and a waterskin.",
+    "properties": {
+      "kind": "Equipment Pack",
+      "cost": "19 gp"
+    },
+    "tags": [
+      "gear",
+      "pack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "scholars-pack",
+    "name": "Scholar’s Pack",
+    "summary": "Includes a backpack, a book of lore, a bottle of ink, an ink pen, 10 sheets of parchment, a little bag of sand, and a small knife.",
+    "description": "Includes a backpack, a book of lore, a bottle of ink, an ink pen, 10 sheets of parchment, a little bag of sand, and a small knife.",
+    "properties": {
+      "kind": "Equipment Pack",
+      "cost": "40 gp"
+    },
+    "tags": [
+      "gear",
+      "pack"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "ale-gallon",
+    "name": "Ale, Gallon",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 2 sp.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "2 sp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "ale-mug",
+    "name": "Ale, Mug",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 4 cp.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "4 cp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "banquet-per-person",
+    "name": "Banquet (Per Person)",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 10 gp.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "10 gp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "bread-loaf",
+    "name": "Bread, Loaf",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 2 cp.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "2 cp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "cheese-hunk",
+    "name": "Cheese, Hunk",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 1 sp.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "1 sp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "inn-stay-squalid",
+    "name": "Inn Stay, Squalid",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 7 cp per day.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "7 cp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "inn-stay-poor",
+    "name": "Inn Stay, Poor",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 1 sp per day.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "1 sp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "inn-stay-modest",
+    "name": "Inn Stay, Modest",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 5 sp per day.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "5 sp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "inn-stay-comfortable",
+    "name": "Inn Stay, Comfortable",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 8 sp per day.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "8 sp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "inn-stay-wealthy",
+    "name": "Inn Stay, Wealthy",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 2 gp per day.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "2 gp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "inn-stay-aristocratic",
+    "name": "Inn Stay, Aristocratic",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 4 gp per day.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "4 gp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "meals-squalid",
+    "name": "Meals, Squalid",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 3 cp per day.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "3 cp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "meals-poor",
+    "name": "Meals, Poor",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 6 cp per day.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "6 cp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "meals-modest",
+    "name": "Meals, Modest",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 3 sp per day.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "3 sp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "meals-comfortable",
+    "name": "Meals, Comfortable",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 5 sp per day.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "5 sp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "meals-wealthy",
+    "name": "Meals, Wealthy",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 8 sp per day.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "8 sp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "meals-aristocratic",
+    "name": "Meals, Aristocratic",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 2 gp per day.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "2 gp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "meat-chunk",
+    "name": "Meat, Chunk",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 3 sp.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "3 sp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "wine-common-pitcher",
+    "name": "Wine, Common (Pitcher)",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 2 sp.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "2 sp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "wine-fine-bottle",
+    "name": "Wine, Fine (Bottle)",
+    "summary": "Food, Drink, and Lodging.",
+    "description": "Food, Drink, and Lodging. Cost 10 gp.",
+    "properties": {
+      "kind": "Food, Drink, and Lodging",
+      "cost": "10 gp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "coach-cab-between-towns",
+    "name": "Coach Cab, Between Towns",
+    "summary": "Service.",
+    "description": "Service. Cost 3 cp per mile.",
+    "properties": {
+      "kind": "Service",
+      "cost": "3 cp per mile"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "coach-cab-within-a-city",
+    "name": "Coach Cab, Within a City",
+    "summary": "Service.",
+    "description": "Service. Cost 1 cp.",
+    "properties": {
+      "kind": "Service",
+      "cost": "1 cp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "hireling-skilled",
+    "name": "Hireling, Skilled",
+    "summary": "Service.",
+    "description": "Service. Cost 2 gp per day.",
+    "properties": {
+      "kind": "Service",
+      "cost": "2 gp per day"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "hireling-untrained",
+    "name": "Hireling, Untrained",
+    "summary": "Service.",
+    "description": "Service. Cost 2 sp per day.",
+    "properties": {
+      "kind": "Service",
+      "cost": "2 sp per day"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "messenger",
+    "name": "Messenger",
+    "summary": "Service.",
+    "description": "Service. Cost 2 cp per mile.",
+    "properties": {
+      "kind": "Service",
+      "cost": "2 cp per mile"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "road-or-gate-toll",
+    "name": "Road or Gate Toll",
+    "summary": "Service.",
+    "description": "Service. Cost 1 cp.",
+    "properties": {
+      "kind": "Service",
+      "cost": "1 cp"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  },
+  {
+    "id": "ships-passage",
+    "name": "Ship’s Passage",
+    "summary": "Service.",
+    "description": "Service. Cost 1 sp per mile.",
+    "properties": {
+      "kind": "Service",
+      "cost": "1 sp per mile"
+    },
+    "tags": [
+      "service"
+    ],
+    "source": "SRD 5.1"
+  }
+]
