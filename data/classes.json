@@ -263,11 +263,13 @@
         }
       ],
       "levels_display": "Levels 1 to 20",
+      "armor_class_base": 10,
       "hit_die_max": 12,
       "hit_die_average": 7,
       "ability_arrays": "15, 13, 14, 10, 12, 8",
       "subclass_level": 3,
       "unarmored_defense": "con",
+      "armor_class_without_armor": "10 + Dexterity + Constitution",
       "pick_grants": [
         {
           "label": "Barbarian",
@@ -684,6 +686,7 @@
         }
       ],
       "levels_display": "Levels 1 to 20",
+      "armor_class_base": 10,
       "hit_die_max": 8,
       "hit_die_average": 5,
       "ability_arrays": "8, 14, 12, 13, 10, 15",
@@ -1337,6 +1340,7 @@
         }
       ],
       "levels_display": "Levels 1 to 20",
+      "armor_class_base": 10,
       "hit_die_max": 8,
       "hit_die_average": 5,
       "ability_arrays": "14, 8, 13, 10, 15, 12",
@@ -1881,6 +1885,7 @@
         }
       ],
       "levels_display": "Levels 1 to 20",
+      "armor_class_base": 10,
       "hit_die_max": 8,
       "hit_die_average": 5,
       "ability_arrays": "8, 12, 14, 13, 15, 10",
@@ -2325,6 +2330,7 @@
         }
       ],
       "levels_display": "Levels 1 to 20",
+      "armor_class_base": 10,
       "hit_die_max": 10,
       "hit_die_average": 6,
       "ability_arrays": "15, 14, 13, 8, 10, 12",
@@ -2667,11 +2673,13 @@
         }
       ],
       "levels_display": "Levels 1 to 20",
+      "armor_class_base": 10,
       "hit_die_max": 8,
       "hit_die_average": 5,
       "ability_arrays": "12, 15, 13, 10, 14, 8",
       "subclass_level": 3,
       "unarmored_defense": "wis",
+      "armor_class_without_armor": "10 + Dexterity + Wisdom",
       "pick_grants": [
         {
           "label": "Monk",
@@ -2997,6 +3005,7 @@
         }
       ],
       "levels_display": "Levels 1 to 20",
+      "armor_class_base": 10,
       "hit_die_max": 10,
       "hit_die_average": 6,
       "ability_arrays": "15, 10, 13, 8, 12, 14",
@@ -3346,6 +3355,7 @@
         }
       ],
       "levels_display": "Levels 1 to 20",
+      "armor_class_base": 10,
       "hit_die_max": 10,
       "hit_die_average": 6,
       "ability_arrays": "12, 15, 13, 8, 14, 10",
@@ -3651,6 +3661,7 @@
         }
       ],
       "levels_display": "Levels 1 to 20",
+      "armor_class_base": 10,
       "hit_die_max": 8,
       "hit_die_average": 5,
       "ability_arrays": "12, 15, 13, 14, 10, 8",
@@ -3742,6 +3753,7 @@
           "name": "Draconic Bloodline",
           "description": "Your innate magic comes from draconic magic that was mingled with your blood or that of your ancestors. Most often, sorcerers with this origin trace their descent back to a mighty sorcerer of ancient times who made a bargain with a dragon or who might even have claimed a dragon parent. Some of these bloodlines are well established in the world, but most are obscure. Any given sorcerer could be the first of a new bloodline, as a result of a pact or some other exceptional circumstance.",
           "armor_bonus": 3,
+          "armor_class_without_armor": "13 + Dexterity",
           "hit_points_per_level": 1
         }
       ],
@@ -4112,6 +4124,7 @@
         }
       ],
       "levels_display": "Levels 1 to 20",
+      "armor_class_base": 10,
       "hit_die_max": 6,
       "hit_die_average": 4,
       "ability_arrays": "10, 13, 14, 8, 12, 15",
@@ -4688,6 +4701,7 @@
         }
       ],
       "levels_display": "Levels 1 to 20",
+      "armor_class_base": 10,
       "hit_die_max": 8,
       "hit_die_average": 5,
       "ability_arrays": "8, 14, 13, 12, 10, 15",
@@ -5193,6 +5207,7 @@
         }
       ],
       "levels_display": "Levels 1 to 20",
+      "armor_class_base": 10,
       "hit_die_max": 6,
       "hit_die_average": 4,
       "ability_arrays": "8, 12, 13, 15, 14, 10",
