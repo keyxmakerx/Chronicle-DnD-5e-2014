@@ -956,6 +956,15 @@
         "background",
         "race"
       ],
+      "creator_hides": [
+        "ability_arrays",
+        "armor_bonus",
+        "armor_class_base",
+        "hit_die_average",
+        "hit_die_max",
+        "level_table",
+        "unarmored_defense"
+      ],
       "creator_numbers": {
         "modifier": {
           "base": 10,
@@ -1014,7 +1023,8 @@
             "keep": true,
             "parts": [
               {
-                "value": 10
+                "step": "class",
+                "property": "armor_class_base"
               },
               {
                 "step": "subclass",

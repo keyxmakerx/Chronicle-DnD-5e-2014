@@ -195,3 +195,31 @@ test('a race’s raises are what its own words give', () => {
     assert.equal(!!p.raise_choices, /two other ability scores/.test(said), name);
   }
 });
+
+test('what only the maths reads stays off the hero builder, and Armor Class without armor is in words', () => {
+  const hero = manifest.entity_presets.find((p) => p.category === 'character');
+  const words = { str: 'Strength', dex: 'Dexterity', con: 'Constitution', int: 'Intelligence', wis: 'Wisdom', cha: 'Charisma' };
+  const seen = new Set();
+  for (const { properties: p } of data.classes) {
+    for (const props of [p, ...p.subclasses]) {
+      for (const [k, v] of Object.entries(props)) {
+        seen.add(k);
+        if (words[v]) assert.ok(hero.creator_hides.includes(k), `${k} would print "${v}"`);
+      }
+      const adds = props.unarmored_defense ? `10 + Dexterity + ${words[props.unarmored_defense]}` : props.armor_bonus ? `${10 + Number(props.armor_bonus)} + Dexterity` : undefined;
+      assert.equal(props.armor_class_without_armor, adds);
+    }
+  }
+  assert.deepEqual(hero.creator_hides.filter((k) => !seen.has(k)), [], 'a hidden name no class carries');
+});
+
+test('every number a new hero gets can be worked out from the class alone', () => {
+  // Chronicle leaves a sum blank when none of the picks it reads carries its
+  // property, so a number only some subclasses carry can't stand by itself.
+  const { sums } = manifest.entity_presets.find((p) => p.category === 'character').creator_numbers;
+  for (const s of sums) {
+    const read = s.parts.filter((p) => p.step && !p.modifier);
+    if (!read.length) continue;
+    for (const c of data.classes) assert.ok(read.some((p) => p.step === 'class' && Number.isFinite(c.properties[p.property])), `${s.fields} is blank for ${c.name}`);
+  }
+});
